@@ -13,5 +13,5 @@ manifest:
 
     - name: openocd
       url: https://github.com/spacecubics/openocd.git
-      revision: release-scobc-a1-openocd
+      revision: sc-norflash-v1.0.0
       path: modules/tools/openocd
